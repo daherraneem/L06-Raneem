@@ -1,5 +1,8 @@
 # gmail-calendar MCP server
 
+Done individually in class (Lesson 6). Submitted with my personal
+code rn-daher; my team code for pair assignments is rr-mkcom (with Raghad Rabah).
+
 An MCP server (Python, official MCP SDK / FastMCP, stdio transport) that lets an
 MCP client work with your Gmail and Google Calendar.
 
